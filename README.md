@@ -1,36 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Phu Quoc Travels - 7-Day Island Journey
 
-## Getting Started
+A premium, SEO-optimized travel itinerary website for Phu Quoc, the "Pearl Island" of Vietnam. This project features a high-end design with immersive animations, a custom design system, and a content-first architecture.
 
-First, run the development server:
+## 🏝️ Project Highlights
+
+- **Interactive Timeline**: A unique scrollytelling experience to explore the 7-day itinerary.
+- **Premium Design**: Modern aesthetic using Playfair Display for elegance and Inter for readability.
+- **Dynamic Content**: All page content is centralized in the `content/` folder for easy management.
+- **Smooth Transitions**: Global page transitions with a custom rotating globe loader.
+- **SEO Ready**: Optimized metadata, semantic HTML, and structured content for search engines.
+
+## 🛠️ Tech Stack
+
+- **Framework**: [Next.js](https://nextjs.org/) (App Router)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Typography**: Playfair Display & Inter (Google Fonts)
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js 18.x or later
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone <repository-url>
+   cd phu-quoc-travel
+   ```
+
+2. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+### Development
+
+Run the development server on port 3001:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3001](http://localhost:3001) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📂 Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `app/`: Next.js pages and layouts.
+- `components/`: Reusable UI components.
+  - `home/`: Home-page specific components (Hero, Timeline, etc.)
+  - `layout/`: Global layout components (Header, Footer, Transitions).
+- `content/`: Centralized content repository (About, Home, Booking).
+- `lib/`: Utility functions and constants.
+- `public/`: Static assets (images, icons).
 
-## Learn More
+## 📄 License
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is private and intended for promotional use of Phu Quoc Travels.
