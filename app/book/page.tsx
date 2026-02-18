@@ -65,10 +65,10 @@ export default function BookingPage() {
                 <div className="max-w-4xl mx-auto bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row">
 
                     {/* Contact Info Sidebar */}
-                    <div className="bg-emerald-deep text-white p-12 md:w-1/3 flex flex-col justify-between">
+                    <div className="bg-emerald-deep text-white p-8 md:p-12 md:w-1/3 flex flex-col justify-between">
                         <div>
-                            <h2 className="text-3xl font-serif font-bold mb-6">{BOOKING_CONTENT.sidebar.title}</h2>
-                            <p className="text-white/80 mb-12">
+                            <h2 className="text-2xl md:text-3xl font-serif font-bold mb-6">{BOOKING_CONTENT.sidebar.title}</h2>
+                            <p className="text-white/80 mb-8 md:mb-12">
                                 {BOOKING_CONTENT.sidebar.description}
                             </p>
 
@@ -89,13 +89,13 @@ export default function BookingPage() {
                             </div>
                         </div>
 
-                        <div className="mt-12 text-sm text-white/30">
+                        <div className="mt-8 md:mt-12 text-sm text-white/30">
                             {BOOKING_CONTENT.sidebar.footerNote}
                         </div>
                     </div>
 
                     {/* Form Section */}
-                    <div className="p-12 md:w-2/3">
+                    <div className="p-8 md:p-12 md:w-2/3">
                         <form onSubmit={handleSubmit} className="space-y-6">
                             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                                 <div className="space-y-2">

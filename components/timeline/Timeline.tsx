@@ -52,7 +52,7 @@ function TimelineNode({ day, index }: { day: any; index: number }) {
             )}
         >
             {/* Central Day Marker */}
-            <div className="absolute left-4 md:left-1/2 w-16 h-16 rounded-full bg-white border-4 border-tropical-green z-10 -translate-x-1/2 flex items-center justify-center shadow-xl transform translate-y-[-50%] md:translate-y-0 top-0 md:top-auto font-serif font-bold text-emerald-deep text-lg">
+            <div className="absolute left-4 md:left-1/2 w-12 h-12 md:w-16 md:h-16 rounded-full bg-white border-4 border-tropical-green z-10 -translate-x-1/2 flex items-center justify-center shadow-xl transform translate-y-[-50%] md:translate-y-0 top-0 md:top-auto font-serif font-bold text-emerald-deep text-base md:text-lg">
                 Day {day.id}
             </div>
 
@@ -60,10 +60,10 @@ function TimelineNode({ day, index }: { day: any; index: number }) {
             <div className={cn("w-full md:w-1/2 pl-12 md:pl-0", isEven ? "md:text-right" : "md:text-left")}>
                 <div className={cn("flex items-center gap-2 mb-2 md:mb-4 text-tropical-green", isEven ? "md:justify-end" : "md:justify-start")}>
                     <Calendar size={18} />
-                    <span className="uppercase tracking-widest text-sm font-bold">Itinerary</span>
+                    <span className="uppercase tracking-widest text-xs md:text-sm font-bold">Itinerary</span>
                 </div>
 
-                <h3 className="text-3xl font-serif font-bold text-emerald-deep mb-4">{day.title}</h3>
+                <h3 className="text-2xl md:text-3xl font-serif font-bold text-emerald-deep mb-4">{day.title}</h3>
                 <p className="text-gray-600 mb-6 leading-relaxed">{day.shortDescription}</p>
 
                 <div className={cn("flex gap-2 mb-6 text-sm font-medium", isEven ? "md:justify-end" : "md:justify-start")}>

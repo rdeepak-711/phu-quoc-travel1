@@ -27,17 +27,17 @@ export default function AboutPage() {
                 </div>
 
                 <div className="container mx-auto px-4 relative z-10 text-center">
-                    <h1 className="text-5xl md:text-7xl font-serif font-bold text-white mb-6 animate-in fade-in slide-in-from-bottom-8 duration-700">
+                    <h1 className="text-4xl md:text-6xl lg:text-7xl font-serif font-bold text-white mb-4 md:mb-6 animate-in fade-in slide-in-from-bottom-8 duration-700 leading-tight">
                         {ABOUT_CONTENT.hero.title}
                     </h1>
-                    <p className="text-xl text-white/90 max-w-2xl mx-auto font-medium">
+                    <p className="text-lg md:text-xl text-white/90 max-w-xl md:max-w-2xl mx-auto font-medium">
                         {ABOUT_CONTENT.hero.subtitle}
                     </p>
                 </div>
             </section>
 
             {/* Narrative Section */}
-            <section className="py-20 bg-sand-cream">
+            <section className="py-12 md:py-20 bg-sand-cream">
                 <div className="container mx-auto px-4">
                     <div className="grid md:grid-cols-2 gap-16 items-center">
                         <div className="space-y-8">
